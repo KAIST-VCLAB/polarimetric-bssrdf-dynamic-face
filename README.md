@@ -36,7 +36,7 @@ For dynamic optimization, you can edit both the `patch_size` and `num_group_fram
 
 Our implementation has been tested on Windows 10 and Ubuntu with the following configurations:
 - Python 3.7, Pytorch 1.13.1, CUDA 11.6 (`docker_env/`)
-- Python 3.11, Pytorch 2.5.1. CUDA 12.4 (`environment.sh`)
+- Python 3.11, Pytorch 2.5.1, CUDA 12.4 (`environment.sh`)
 
 A Docker environment is also provided in the `docker_env` folder.
 

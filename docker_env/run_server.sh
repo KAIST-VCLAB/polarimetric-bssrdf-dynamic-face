@@ -8,7 +8,7 @@ then
     echo "Using code under $HOST_CODE_DIR"
     echo "================================================================"
 else
-    echo "Code dir not exsist. Git clone first"
+    echo "Code dir does not exist. Git clone first"
     echo "================================================================"
     exit
 fi
